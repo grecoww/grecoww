@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Nicolas Greco, known as `grecoww`
-- 👀 I’m interested in full-stack development and machine learning
-- 🌱 I’m currently learning Python and Node.js
+- 👀 I’m interested in full-stack development
+- 🌱 I’m currently learning typescript and node.js
 - 📫 How to reach me:
   https://www.linkedin.com/in/nicolas-greco-160a5b258/
 
